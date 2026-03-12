@@ -1,0 +1,258 @@
+{
+  "site": {
+    "site_id": "site-0001",
+    "selected_template": "theme-01",
+    "language_code": "en"
+  },
+  "business": {
+    "name": "Ali Plumbing Services",
+    "tagline": "Trusted Local Plumbing Experts",
+    "small_label": "PLUMBING"
+  },
+  "contact": {
+    "phone_display": "(214) 555-1111",
+    "phone_e164": 12145551111,
+    "whatsapp": 12145551111,
+    "email": "hello@aliplumbing.com",
+    "street_address": "123 Main Street"
+  },
+  "location": {
+    "city": "Dallas",
+    "state": "Texas",
+    "country": "USA",
+    "postal_code": 75001
+  },
+  "branding": {
+    "logo_url": "",
+    "logo_alt": "Ali Plumbing Services logo",
+    "favicon_url": "",
+    "primary_color": "#0f2f4d",
+    "secondary_color": "#ff7a3d",
+    "background_color": "#ffffff",
+    "text_color": "#111827",
+    "card_color": "#ffffff"
+  },
+  "seo": {
+    "title": "Ali Plumbing Services — Trusted Local Plumbing Experts in Dallas, TX",
+    "description": "Ali Plumbing Services provides fast, reliable plumbing in Dallas and nearby communities. Drain cleaning, leak repair, water heater service and 24/7 emergency plumbing from experienced local technicians. Call (214) 555-1111 for same-day service.",
+    "og_title": "Ali Plumbing Services — Trusted Local Plumbing Experts in Dallas, TX",
+    "og_description": "Ali Plumbing Services provides fast, reliable plumbing in Dallas and nearby communities. Drain cleaning, leak repair, water heater service and 24/7 emergency plumbing from experienced local technicians. Call (214) 555-1111 for same-day service."
+  },
+  "hero": {
+    "badge": "",
+    "title": "Ali Plumbing Services",
+    "subtitle": "",
+    "description": "",
+    "background_image": "",
+    "primary_cta_label": "Get Free Quote",
+    "secondary_cta_label": "Call Now",
+    "rating_label": "",
+    "reviews_label": "",
+    "trust_label": ""
+  },
+  "about": {
+    "section_title": "",
+    "lead": "",
+    "badge_value": "",
+    "badge_label": "",
+    "image": ""
+  },
+  "services": {
+    "seed": [
+      "Drain Cleaning",
+      "Leak Repair",
+      "Water Heater Repair",
+      "Emergency Plumbing"
+    ],
+    "items": [
+      {
+        "title": "",
+        "description": "",
+        "image": ""
+      },
+      {
+        "title": "",
+        "description": "",
+        "image": ""
+      },
+      {
+        "title": "",
+        "description": "",
+        "image": ""
+      },
+      {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    ]
+  },
+  "why_choose_us": [
+    {
+      "title": "Fast Local Response",
+      "description": "We prioritize same-day or rapid appointment windows for customers across Dallas and nearby cities so issues are resolved quickly."
+    },
+    {
+      "title": "Transparent Pricing",
+      "description": "You’ll receive clear estimates and explanations before any work begins — no hidden fees or surprise charges."
+    },
+    {
+      "title": "Experienced Technicians",
+      "description": "Our team handles a wide range of residential plumbing problems with practical, reliable solutions focused on long-term fixes."
+    },
+    {
+      "title": "Dedicated Customer Care",
+      "description": "We communicate clearly, treat your home with respect, and follow up to make sure repairs meet your expectations."
+    }
+  ],
+  "process": {
+    "section_title": "How It Works",
+    "steps": [
+      {
+        "title": "",
+        "description": "",
+        "image": ""
+      },
+      {
+        "title": "",
+        "description": "",
+        "image": ""
+      },
+      {
+        "title": "",
+        "description": "",
+        "image": ""
+      },
+      {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      {
+        "question": "",
+        "answer": ""
+      },
+      {
+        "question": "",
+        "answer": ""
+      },
+      {
+        "question": "",
+        "answer": ""
+      },
+      {
+        "question": "",
+        "answer": ""
+      }
+    ]
+  },
+  "reviews": {
+    "rating": "4.9",
+    "count": "100+",
+    "summary": "",
+    "items": [
+      {
+        "name": "",
+        "rating": "",
+        "text": "",
+        "source": ""
+      },
+      {
+        "name": "",
+        "rating": "",
+        "text": "",
+        "source": ""
+      },
+      {
+        "name": "",
+        "rating": "",
+        "text": "",
+        "source": ""
+      }
+    ]
+  },
+  "areas": {
+    "items": [
+      "Dallas",
+      "Plano",
+      "Irving",
+      "Richardson",
+      "Garland",
+      "Frisco"
+    ]
+  },
+  "cta": {
+    "primary_text": "Get Free Quote",
+    "primary_link": "#contact",
+    "secondary_text": "Call Now",
+    "secondary_link": "tel:12145551111"
+  },
+  "nav": {
+    "0": {
+      "label": "Home",
+      "href": "/"
+    },
+    "1": {
+      "label": "Services",
+      "href": "#services"
+    },
+    "2": {
+      "label": "About",
+      "href": "#about"
+    },
+    "3": {
+      "label": "FAQ",
+      "href": "#faq"
+    },
+    "4": {
+      "label": "Contact",
+      "href": "#contact"
+    },
+    "home_label": "Home",
+    "about_label": "About",
+    "services_label": "Services",
+    "benefits_label": "Benefits",
+    "areas_label": "Areas",
+    "reviews_label": "Reviews",
+    "faq_label": "FAQ",
+    "contact_label": "Contact",
+    "process_label": "Process",
+    "location_label": "Location"
+  },
+  "footer": {
+    "copyright": "© 2026 Ali Plumbing Services. All rights reserved.",
+    "quick_links": [
+      {
+        "label": "Request Service",
+        "url": "",
+        "href": "/contact"
+      },
+      {
+        "label": "Services",
+        "url": "",
+        "href": "#services"
+      },
+      {
+        "label": "Areas Served",
+        "url": "",
+        "href": "#areas"
+      }
+    ]
+  },
+  "social": {
+    "facebook": null,
+    "instagram": null,
+    "youtube": "",
+    "tiktok": "",
+    "linkedin": "",
+    "whatsapp": {
+      "number_e164": "+12145551111",
+      "link": "https://wa.me/12145551111"
+    },
+    "yelp": null
+  }
+}
